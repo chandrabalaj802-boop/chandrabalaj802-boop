@@ -34,12 +34,12 @@ Currently working on **ReviewRocket**, an AI code review bot. I also built **Cod
 
 ## 📊 GitHub Stats
 
-![Streak](https://streak-stats.demolab.com?user=chandrabalaj802-boop&theme=tokyonight)
+![Streak](https://streak-stats.demolab.com?user=chandrabalaj802-boop&theme=dracula)
 
-![Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=chandrabalaj802-boop&layout=compact&theme=tokyonight)
+![Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=chandrabalaj802-boop&layout=compact&theme=dracula)
 
 ## 📈 Activity Graph
 
-![Graph](https://github-readme-activity-graph.vercel.app/graph?username=chandrabalaj802-boop&theme=tokyo-night)
+![Graph](https://github-readme-activity-graph.vercel.app/graph?username=chandrabalaj802-boop&theme=dracula)
 
 </div>
