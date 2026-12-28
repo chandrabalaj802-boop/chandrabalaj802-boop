@@ -7,4 +7,4 @@ Second-year CSE student at Erode Sengunthar Engineering College.
 - Code Battle: two-player live coding game
 
 
-**Skills:** Python, JavaScript, React, FastAPI, Supabase, Java, C
+**Skills:** Python, JavaScript, React, FastAPI, Supabase
